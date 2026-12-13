@@ -16,6 +16,7 @@ static Window root;
 #define BORDER 15
 
 
+
 int main() {
 
     Window win;
