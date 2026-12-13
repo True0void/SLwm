@@ -1,4 +1,8 @@
+SRC = SLwm.c
 
-all : SLwm
-SLwm : SLwm.c
-	$(CC) SLwm.c -lX11 -o SLwm
+CC = gcc
+LIBS = -lX11
+
+all : ${src}
+
+

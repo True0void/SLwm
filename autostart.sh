@@ -1,1 +1,0 @@
-feh --bg-fill "$HOME/wallpapers/"
