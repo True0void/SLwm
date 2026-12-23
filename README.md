@@ -1,2 +1,2 @@
 # SLwm
-less
+yumi
